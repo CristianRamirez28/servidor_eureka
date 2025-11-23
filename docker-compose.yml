@@ -1,0 +1,11 @@
+version: '3.8' 
+
+services:
+  servidoreureka:
+    build: . 
+    image: eureka-server-cocina:latest
+    container_name: servidoreureka 
+    mem_limit: 512m
+    ports:
+      - "8761:8761" 
+    restart: always
